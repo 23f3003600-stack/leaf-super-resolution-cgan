@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pth
+submission.csv
+data/
+*.db
+.ipynb_checkpoints/
+results_*/
